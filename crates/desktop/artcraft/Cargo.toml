@@ -22,6 +22,8 @@ crate-type = ["staticlib", "cdylib", "rlib"]
 tauri-build = { version = "2.6.2", features = [] }
 
 [dependencies]
+craft-image-codecs.workspace = true
+craft-update = { git = "https://github.com/storytold/craft-libs", rev = "b4b6192f70fd84f7c4941b3a3732b014f6dc18bc" }
 toml.workspace = true
 browser_emulation.workspace = true
 cookie_store_wrapper = { workspace = true, features = ["wreq"] }
