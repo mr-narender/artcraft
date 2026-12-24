@@ -15,8 +15,8 @@ path = "src/lib.rs"
 
 [dependencies]
 
-# External
-infer = "0.19.0" # Mimetype detection
+# Shared Craft libraries
+craft-sniff = { git = "https://github.com/storytold/craft-libs", rev = "b4b6192f70fd84f7c4941b3a3732b014f6dc18bc" } # File signature detection
 
 [dev-dependencies]
 test_utils = { path = "../../../testing/test_utils" }
